@@ -1,0 +1,7 @@
+Sample,Reads,GC %,Mean Q,Reads with mean Q>=30 %,Lowest median Q,Max adapter %,Duplication %
+S1_good,20000,41.0,34.09,100.0,32.0,0.0,0.48
+S2_good,20000,41.0,34.09,100.0,32.0,0.0,0.47
+S3_low3prime,20000,41.0,28.25,0.48,14.0,0.0,0.5
+S4_adapter,20000,43.0,34.09,100.0,32.0,34.7,0.44
+S5_duplicated,20000,41.0,34.09,100.0,32.0,0.0,60.66
+S6_contaminated,20000,48.0,34.09,100.0,32.0,0.0,0.41

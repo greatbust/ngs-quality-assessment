@@ -1,0 +1,7 @@
+,Per base sequence quality,Per sequence quality scores,Per base sequence content,Per sequence GC content,Per base N content,Sequence Length Distribution,Sequence Duplication Levels,Overrepresented sequences,Adapter Content
+S1_good,pass,pass,pass,pass,pass,pass,pass,pass,pass
+S2_good,pass,pass,pass,pass,pass,pass,pass,pass,pass
+S3_low3prime,fail,pass,pass,pass,pass,pass,pass,pass,pass
+S4_adapter,pass,pass,pass,pass,pass,pass,pass,pass,fail
+S5_duplicated,pass,pass,pass,pass,pass,pass,fail,warn,pass
+S6_contaminated,pass,pass,pass,fail,pass,pass,pass,pass,pass
